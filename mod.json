@@ -1,0 +1,56 @@
+{
+    "geode": "6.0.0",
+    "gd": {
+        "android": "2.2091"
+    },
+    "id": "usuario.fps-boost",
+    "name": "FPS Boost",
+    "version": "v1.1.0",
+    "developer": "Usuario",
+    "description": "Quita efectos pesados para que los niveles vayan mas fluidos.",
+    "settings": {
+        "no-particles": {
+            "type": "bool",
+            "name": "Quitar particulas",
+            "default": true
+        },
+        "no-glow": {
+            "type": "bool",
+            "name": "Quitar brillos",
+            "default": true,
+            "description": "Se aplica al volver a entrar al nivel."
+        },
+        "no-shaders": {
+            "type": "bool",
+            "name": "Quitar efectos de pantalla",
+            "default": true
+        },
+        "no-trails": {
+            "type": "bool",
+            "name": "Quitar estelas",
+            "default": true
+        },
+        "no-shake": {
+            "type": "bool",
+            "name": "Quitar temblor de camara",
+            "default": true
+        },
+        "no-death-effect": {
+            "type": "bool",
+            "name": "Quitar explosion al morir",
+            "default": true
+        },
+        "no-decoration": {
+            "type": "bool",
+            "name": "Ocultar decoracion",
+            "default": false,
+            "description": "Puede ocultar guias visuales. Se aplica al volver a entrar al nivel."
+        },
+        "fast-triggers": {
+            "type": "bool",
+            "name": "Optimizar movimiento y rotacion",
+            "description": "Gana mas con Ocultar decoracion activado.",
+            "default": true
+        }
+    }
+}
